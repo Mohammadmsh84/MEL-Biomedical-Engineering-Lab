@@ -1,0 +1,236 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{geometry}
+\geometry{a4paper, margin=2.5cm}
+\usepackage{xepersian}
+\settextfont{Arad} % در صورت نیاز فونت دلخواه خود را جایگزین کنید (مثل B Nazanin یا XB Niloofar)
+
+\begin{document}
+	
+	% ================= صفحه عنوان =================
+	\begin{titlepage}
+		\centering
+		\vspace*{2cm}
+		
+		{\Huge \textbf{گزارش کار آزمایشگاه}} \\[1.5cm]
+		
+		{\LARGE \textbf{درس: آزمایشگاه مهندسی پزشکی}} \\[1cm]
+		
+		{\Large \textbf{استاد:} جناب آقای دکتر جاهد} \\[2cm]
+		
+		{\large \textbf{اعضای گروه:}} \\
+		\vspace{0.5cm}
+		{\Large [name removed] (شماره دانشجویی: [student ID removed])} \\
+		\vspace{0.3cm}
+		{\Large [name removed] (شماره دانشجویی: [student ID removed])} \\[3cm]
+		
+		{\large \today}
+		
+		\vfill
+	\end{titlepage}
+	
+	% ================= شروع گزارش =================
+	\newpage
+	\section*{توضیحات اسلایدهای معرفی نرم‌افزار LabChart}
+
+	
+	% --- اسلاید 2 ---
+	\subsection*{اسلاید ۲}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_2.png}
+		%\vspace{4cm}
+	\end{figure}
+	\textbf{توضیح:} این تصویر پنجره شروع نرم‌افزار \lr{(Welcome Center)}  را نشان می‌دهد. در اینجا از بخش آزمایش‌ها، فایل تنظیمات مربوط به ثبت پالس \lr{(Pulse Setting)}  را برای شروع کار انتخاب می‌کند.
+	
+	% --- اسلاید 3 ---
+	\subsection*{اسلاید ۳}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_3.png}
+		%\vspace{4cm}
+	\end{figure}
+	\textbf{توضیح:} محیط اصلی نرم‌افزار شامل دو پنجره Chart View و Scope View دیده می‌شود. با انتخاب گزینه Pulse Transducer سنسور پالس به کانال معرفی و متصل می گردد.
+	\newpage
+	
+	% --- اسلاید 4 ---
+	\subsection*{اسلاید ۴}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_4.png}
+		%\vspace{4cm}
+
+	\end{figure}
+	\textbf{توضیح:} پنجره تنظیمات سنسور پالس  \lr{(Pulse Transducer)} باز شده است. در این مرحله، محدوده دامنه (Range) بر روی 200 میلی‌ولت تنظیم می‌شود تا سیگنال دریافتی بهینه و کامل در صفحه نمایش داده شود.
+	
+	% --- اسلاید 5 ---
+	\subsection*{اسلاید ۵}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_5.png}
+
+	\end{figure}
+	\textbf{توضیح:} نمای باز شده‌ی منوی File برای ذخیره یا فراخوانی داده‌ها نمایش داده شده است. همچنین سیگنال پالس در حالت آماده‌به‌کار (Idle) درون پنجره‌ها به چشم می‌خورد.
+	\newpage
+	
+	% --- اسلاید 6 ---
+	\subsection*{اسلاید ۶}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_6.png}
+	\end{figure}
+	\textbf{توضیح:} نرم‌افزار در حال ثبت سیگنال (Recording) است و دکمه Stop فعال می‌باشد. شکل‌موج‌های پالس خون به وضوح در دو نمای Chart و Scope در حال رسم شدن هستند.
+	
+	% --- اسلاید 7 ---
+	\subsection*{اسلاید ۷}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_7.png}
+
+	\end{figure}
+	\textbf{توضیح:} این اسلاید نحوه تغییر فرکانس نمونه‌برداری \lr{(Sampling Rate)} را نشان می‌دهد. با استفاده از منوی بالا سمت راست، نرخ نمونه‌برداری بر روی ۴۰۰ نمونه بر ثانیه ($400 /s$) تنظیم شده است.
+	\newpage
+	
+	% --- اسلاید 8 ---
+	\subsection*{اسلاید ۸}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_8.png}
+
+	\end{figure}
+	\textbf{توضیح:} فرآیند ثبت داده متوقف شده و سیستم در حالت Idle قرار دارد. داده‌های ثبت شده قبلی در پنجره Chart View قابل مشاهده‌اند و دکمه Start برای شروع مجدد آماده است.
+	
+	% --- اسلاید 9 ---
+	\subsection*{اسلاید ۹}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_9.png}
+
+	\end{figure}
+	\textbf{توضیح:} اجرای دستورات به صورت خودکار؛ منوی Macro باز شده و وضعیت  \lr{(Playing Macro)} برای انجام تنظیمات یا ثبت برنامه‌ریزی شده نمایش داده شده است.
+	\newpage
+	
+	% --- اسلاید 10 ---
+	\subsection*{اسلاید ۱۰}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_10.png}
+
+	\end{figure}
+	\textbf{توضیح:} نمونه‌برداری با مدت زمان مشخص از طریق ماکرو به اتمام رسیده است و یک بلوک کامل از سیگنال پالس در بازه زمانی تعیین شده ثبت شده است.
+	
+	% --- اسلاید 11 ---
+	\subsection*{اسلاید ۱۱}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_11.png}
+
+	\end{figure}
+	\textbf{توضیح:} باز کردن پنجره  \lr{(Manage Macros)}. از این بخش می‌توانیم ماکروهای از پیش نوشته شده را اجرا، ویرایش یا ماکروی جدیدی تعریف کنیم.
+	\newpage
+	
+	% --- اسلاید 12 ---
+	\subsection*{اسلاید ۱۲}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_12.png}
+	\end{figure}
+	\textbf{توضیح:} محیط ویرایش کد ماکرو نمایش داده شده است. در این اسکریپت، دستور \lr{`Call Doc.SetSampleRate(400)`} برای تنظیم خودکار نرخ نمونه‌برداری بر روی ۴۰۰ نوشته شده است.
+	
+	% --- اسلاید 13 ---
+	\subsection*{اسلاید ۱۳}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_13.png}
+
+	\end{figure}
+	\textbf{توضیح:} با راست‌کلیک بر روی صفحه نمایش سیگنال، منویی باز شده است که شامل گزینه افزودن کامنت \lr{(Add Comment)} می‌باشد؛ این ابزار برای نشانه‌گذاری وقایع حین آزمایش کاربرد دارد.
+	\newpage
+	
+	% --- اسلاید 14 ---
+	\subsection*{اسلاید ۱۴}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_14.png}
+
+	\end{figure}
+	\textbf{توضیح:} سیگنال ثبت شده به همراه دو کامنت درج شده در طول زمان نشان داده شده است. محل دقیق درج کامنت‌ها با خط‌چین‌های عمودی روی نمودار مشخص است.
+	
+	% --- اسلاید 15 ---
+	\subsection*{اسلاید ۱۵}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_15.png}
+
+	\end{figure}
+	\textbf{توضیح:} راست‌کلیک روی یکی از کامنت‌های ثبت شده باعث می شود گزینه‌های مدیریتی کامنت شامل  ,(Edit) (Delete) و (Move) نمایش داده شود.
+	\newpage
+	
+	% --- اسلاید 16 ---
+	\subsection*{اسلاید ۱۶}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_16.png}
+
+	\end{figure}
+	\textbf{توضیح:} محیط ویرایش مستقیم متن یک کامنت در پایین نمودار نشان داده شده است که در اسلاید در حال تغییر نام یا افزودن توضیحات جدید \lr{(salam)} روی کامنت قبلی است.
+	
+	% --- اسلاید 17 ---
+	\subsection*{اسلاید ۱۷}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_17.png}
+	\end{figure}
+	\textbf{توضیح:}  \lr{(Comments Window)} باز شده است. این پنجره یک لیست جامع از تمامی کامنت‌های ثبت شده در طول آزمایش را به همراه کانال، زمان دقیق وقوع و متن کامنت نشان می‌دهد.
+	\newpage
+	
+	% --- اسلاید 18 ---
+	\subsection*{اسلاید ۱۸}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_18.png}
+
+	\end{figure}
+	\textbf{توضیح:} استفاده از \lr{(Find and Select)} برای پیدا کردن سریع نقاط خاصی در داده‌ها، کامنت‌ها و یا \lr{(Event Markers)} در کانال‌های ثبت شده.
+	
+	% --- اسلاید 19 ---
+	\subsection*{اسلاید ۱۹}
+	\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_19.png}
+
+		\end{figure}
+		\textbf{توضیح:} نمای Scope View در حالت Overlay نشان داده شده است؛ به این صورت که چند صفحه از داده‌های ثبت شده در بلوک‌های مختلف، برای مقایسه راحت‌تر روی هم رسم شده‌اند.
+		\newpage
+		
+		% --- اسلاید 20 ---
+		\subsection*{اسلاید ۲۰}
+		\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_20.png}
+
+		\end{figure}
+		\textbf{توضیح:} ابزار Zoom View فراخوانی شده است. این ابزار بخش انتخاب شده‌ای از سیگنال پالس را بزرگنمایی می‌کند تا تحلیل شکل امواج با جزئیات بیشتر ممکن شود.
+		
+		% --- اسلاید 21 ---
+		\subsection*{اسلاید ۲۱}
+		\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_21.png}
+
+		\end{figure}
+		\textbf{توضیح:} یک نمای (Close-up) از موج‌های پالس خون؛ در این میزان از بزرگنمایی می‌توان به دقت قله‌ها و افت‌های سیگنال را بر حسب زمان اندازه‌گیری و تحلیل نمود.
+		\newpage
+		
+		% --- اسلاید 22 ---
+		\subsection*{اسلاید ۲۲}
+		\begin{figure}[H]
+		\centering
+		\includegraphics[width=0.8\textwidth]{slide_22.png}
+
+		\end{figure}
+		\textbf{توضیح:} تغییر حالت نمایش برای آنالیز ضربان؛ در این تصویر پنجره نرم‌افزار به دو بخش تقسیم شده است: کانال بالا سیگنال خام پالس را نشان می‌دهد و کانال پایین (BPM) نرخ ضربان قلب محاسبه شده در هر لحظه را رسم می‌کند.
+		
+	\end{document}
